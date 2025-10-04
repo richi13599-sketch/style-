@@ -1,0 +1,2 @@
+STYLE WEB - Paquete completo
+Abrir index.html en navegador. Las imágenes están en /assets (placeholders). Los videos están embebidos desde YouTube (requieren conexión). Puedes reemplazar imágenes en /assets por fotos reales.
